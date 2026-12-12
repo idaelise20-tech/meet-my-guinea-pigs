@@ -7,6 +7,8 @@ const guineaPigs = [
     image: "assets/images/Cutie1.jpg.JPEG",
     imageAlt:
       "	Cutie faces the camera on a red blanket, with a pink nose peeking through golden fur.",
+    extraImage: "assets/images/Cutie2.jpg.JPEG",
+    extraImageAlt: "Cutie faces the camera on a red blanket",
   },
   {
     id: 2,
@@ -229,6 +231,56 @@ function showFavourites() {
     });
 
     card.append(image, heading, details, removeButton);
+    if (pig.extraImage) {
+      const photos = [
+        { src: pig.image, alt: pig.imageAlt },
+        { src: pig.extraImage, alt: pig.extraImageAlt },
+      ];
+      let photoIndex = 0;
+
+      const controls = document.createElement("div");
+      controls.className = "guinea-pig-card__photo-controls";
+
+      const previous = document.createElement("button");
+      previous.type = "button";
+      previous.textContent = "Previous";
+      previous.setAttribute("aria-label", `Previous photo of ${pig.name}`);
+
+      const counter = document.createElement("span");
+      counter.setAttribute("aria-live", "polite");
+
+      const next = document.createElement("button");
+      next.type = "button";
+      next.textContent = "Next";
+      next.setAttribute("aria-label", `Next photo of ${pig.name}`);
+
+      function showPhoto() {
+        image.src = photos[photoIndex].src;
+        image.alt = photos[photoIndex].alt;
+        counter.textContent = `${photoIndex + 1} of ${photos.length}`;
+      }
+      previous.addEventListener("click", () => {
+        if (photoIndex === 0) {
+          photoIndex = photos.length - 1;
+        } else {
+          photoIndex--;
+        }
+        showPhoto();
+      });
+
+      next.addEventListener("click", () => {
+        if (photoIndex === photos.length - 1) {
+          photoIndex = 0;
+        } else {
+          photoIndex++;
+        }
+        showPhoto();
+      });
+
+      controls.append(previous, counter, next);
+      image.after(controls);
+      showPhoto();
+    }
     favouritesList.append(card);
   });
 }

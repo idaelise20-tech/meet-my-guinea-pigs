@@ -1,0 +1,16 @@
+/* Colours, typography and spacing */
+:root {
+  --color-background: #faf7f2;
+  --color-surface: #ffffff;
+  --color-text: #302923;
+  --color-accent: #315c45;
+  --color-border: #80766c;
+
+  --font-body: "Nunito", Arial, sans-serif;
+  --font-size-body: 1rem;
+
+  --space-small: 0.5rem;
+  --space-medium: 1rem;
+  --space-large: 2rem;
+  --radius-small: 0.25rem;
+}

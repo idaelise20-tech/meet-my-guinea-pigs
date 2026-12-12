@@ -8,19 +8,24 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap"
     />
+    <link rel="stylesheet" href="css/variables.css" />
     <link rel="stylesheet" href="css/styles.css" />
     <script src="js/app.js" defer></script>
   </head>
   <body>
-    <header>
-      <nav aria-label="Main navigation">
-        <a href="index.html" aria-current="page">Guinea pigs</a>
-        <a href="favourites.html">Your favourites</a>
-        <a href="contact.html">Contact</a>
-      </nav>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-header__brand" href="index.html">Meet our guinea pigs</a>
+
+        <nav class="site-header__nav" aria-label="Main navigation">
+          <a href="index.html" aria-current="page">Guinea pigs</a>
+          <a href="favourites.html">Your favourites</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
     </header>
     <main class="catalogue">
-      <h1 class="page-title">Meet our guinea pigs</h1>
+      <h1 class="page-title">Guinea pig catalogue</h1>
       <p class="catalogue__description">
         Meet our guinea pigs, along with some we’ve had in the past and others
         we have met along the way
@@ -53,5 +58,11 @@
       </div>
       <div id="guinea-pig-list" class="catalogue__list"></div>
     </main>
+    <footer class="site-footer">
+      <p>
+        This website is a student project created for educational purposes. It
+        is not an official website or affiliated with any organisation.
+      </p>
+    </footer>
   </body>
 </html>
