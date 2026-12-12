@@ -113,6 +113,8 @@ const coatFilter = document.querySelector("#coat-filter");
 const ageSort = document.querySelector("#age-sort");
 const guineaPigList = document.querySelector("#guinea-pig-list");
 
+// Filter by name and coat type, then sort the matches by age and display them.
+
 function showSearchResults() {
   const searchText = searchInput.value.trim().toLowerCase();
 
@@ -151,6 +153,8 @@ function showSearchResults() {
     favouriteButton.type = "button";
     favouriteButton.textContent = "Add to favourites";
     favouriteButton.dataset.id = guineaPig.id;
+
+    // Read the saved IDs to check whether this guinea pig is already a favourite.
     const favouriteIds = JSON.parse(
       localStorage.getItem("favouriteIds") || "[]",
     );
@@ -182,6 +186,8 @@ if (guineaPigList) {
   showSearchResults();
 }
 const favouritesList = document.querySelector("#favourites-list");
+
+// Use the saved IDs to find and display the visitor's favourite guinea pigs.
 
 function showFavourites() {
   const savedIds = JSON.parse(localStorage.getItem("favouriteIds") || "[]");

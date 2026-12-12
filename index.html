@@ -23,20 +23,30 @@
       </p>
 
       <!-- Search, filter and sort controls -->
-      <label for="name-search">Search by name</label>
-      <input type="search" id="name-search" />
-      <label for="coat-filter">Coat type</label>
-      <select id="coat-filter">
-        <option value="all">All coat types</option>
-        <option value="rex">Rex</option>
-        <option value="long-haired">Long-haired</option>
-        <option value="american">American</option>
-      </select>
-      <label for="age-sort">Sort by age</label>
-      <select id="age-sort">
-        <option value="youngest">Youngest first</option>
-        <option value="oldest">Oldest first</option>
-      </select>
+      <div class="catalogue__controls">
+        <div class="catalogue__field">
+          <label for="name-search">Search by name</label>
+          <input type="search" id="name-search" />
+        </div>
+
+        <div class="catalogue__field">
+          <label for="coat-filter">Coat type</label>
+          <select id="coat-filter">
+            <option value="all">All coat types</option>
+            <option value="rex">Rex</option>
+            <option value="long-haired">Long-haired</option>
+            <option value="american">American</option>
+          </select>
+        </div>
+
+        <div class="catalogue__field">
+          <label for="age-sort">Sort by age</label>
+          <select id="age-sort">
+            <option value="youngest">Youngest first</option>
+            <option value="oldest">Oldest first</option>
+          </select>
+        </div>
+      </div>
       <div id="guinea-pig-list" class="catalogue__list"></div>
     </main>
   </body>

@@ -1,4 +1,47 @@
+.catalogue {
+  max-width: 48rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
 .catalogue__list {
   display: grid;
+  grid-template-columns: 1fr;
   gap: 2rem;
+  max-width: 48rem;
+  margin: 1.5rem auto;
+}
+/* Keep the whole guinea pig visible in both portrait and landscape photos. */
+.guinea-pig-card img {
+  display: block;
+  width: 100%;
+  height: 18rem;
+  object-fit: contain;
+  object-position: left center;
+}
+.catalogue__controls {
+  display: grid;
+  gap: 0.75rem;
+}
+.catalogue__field {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.catalogue__field input[type="search"],
+.catalogue__field select {
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid #666;
+  border-radius: 0.25rem;
+  padding: 0.4rem 0.5rem;
+  background-color: #fff;
+}
+}
+@media (min-width: 40rem) {
+  .catalogue__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    .catalogue__controls {
+      grid-template-columns: 2fr 1fr 1fr;
+    }
+  }
 }
