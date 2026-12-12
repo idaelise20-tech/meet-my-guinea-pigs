@@ -13,38 +13,48 @@
     <script src="js/app.js" defer></script>
   </head>
   <body>
-    <header>
-      <nav aria-label="Main navigation">
-        <a href="index.html" aria-current="page">Guinea pigs</a>
-        <a href="favourites.html">Your favourites</a>
-        <a href="contact.html">Contact</a>
-      </nav>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-header__brand" href="index.html">Meet our guinea pigs</a>
+
+        <nav class="site-header__nav" aria-label="Main navigation">
+          <a href="index.html">Guinea pigs</a>
+          <a href="favourites.html">Your favourites</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+      </div>
     </header>
+    <main class="contact catalogue">
+      <h1 class="page-title">Contact</h1>
+      <p class="contact__description">
+        Try the contact form as part of this student project. Messages entered
+        here are not sent.
+      </p>
+      <form class="contact-form" id="contact-form">
+        <div class="contact-form__field">
+          <label for="contact-name">Name</label>
+          <input type="text" id="contact-name" autocomplete="name" required />
+        </div>
 
-    <h1 class="page-title">Contact</h1>
-    <p class="contact__description">
-      Try the contact form as part of this student project. Messages entered
-      here are not sent.
-    </p>
-    <form class="contact-form" id="contact-form">
-      <div class="contact-form__field">
-        <label for="contact-name">Name</label>
-        <input type="text" id="contact-name" autocomplete="name" required />
-      </div>
+        <div class="contact-form__field">
+          <label for="contact-email">Email</label>
+          <input
+            type="email"
+            id="contact-email"
+            autocomplete="email"
+            required
+          />
+        </div>
 
-      <div class="contact-form__field">
-        <label for="contact-email">Email</label>
-        <input type="email" id="contact-email" autocomplete="email" required />
-      </div>
+        <div class="contact-form__field">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" rows="5" required></textarea>
+        </div>
 
-      <div class="contact-form__field">
-        <label for="contact-message">Message</label>
-        <textarea id="contact-message" rows="5" required></textarea>
-      </div>
-
-      <button type="submit">Send message</button>
-      <p id="contact-status" role="status"></p>
-    </form>
+        <button type="submit">Send message</button>
+        <p id="contact-status" role="status"></p>
+      </form>
+    </main>
     <footer class="site-footer">
       <p>
         This website is a student project created for educational purposes. It
