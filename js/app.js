@@ -67,7 +67,7 @@ const guineaPigs = [
     name: "Sara",
     ageInMonths: 24,
     coatType: "long-haired",
-    image: "assets/images/sara_sweden.jpg",
+    image: "assets/images/Sara_sweden.jpg",
     imageAlt:
       "Sara nibbles a cucumber slice on the grass, her white nose poking out beneath long golden fur.",
   },
@@ -94,7 +94,7 @@ const guineaPigs = [
     name: "Poppy",
     ageInMonths: 36,
     coatType: "rex",
-    image: "assets/images/poppy2.jpg",
+    image: "assets/images/Poppy2.jpg",
     imageAlt:
       "Poppy sits on a wooden floor, her dark fur standing out against the pale wood.",
   },
@@ -103,7 +103,7 @@ const guineaPigs = [
     name: "Bengt",
     ageInMonths: 25,
     coatType: "american",
-    image: "assets/images/bengt_sweden.jpg",
+    image: "assets/images/Bengt_sweden.jpg",
     imageAlt:
       "|Bengt, a black guinea pig, nibbles a thick slice of cucumber on the grass.",
   },
@@ -112,7 +112,7 @@ const guineaPigs = [
     name: "Nugget",
     ageInMonths: 3,
     coatType: "rex",
-    image: "assets/images/nugget.jpg",
+    image: "assets/images/Nugget.jpg",
     imageAlt:
       "Baby Nugget is held in two hands, with a white stripe running down the forehead to a pink nose.|",
   },
@@ -122,7 +122,7 @@ const guineaPigs = [
     name: "Bamse",
     ageInMonths: 3,
     coatType: "rex",
-    image: "assets/images/bamsebror.jpg",
+    image: "assets/images/Bamsebror.jpg",
     imageAlt:
       "Bamse stands beside a wooden wall in his enclosure, showing his ruffled reddish-brown fur.",
   },
