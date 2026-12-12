@@ -67,7 +67,7 @@ const guineaPigs = [
     name: "Sara",
     ageInMonths: 24,
     coatType: "long-haired",
-    image: "assets/images/Sara_sweden.jpg",
+    image: "assets/images/Sara_Sweden.jpg",
     imageAlt:
       "Sara nibbles a cucumber slice on the grass, her white nose poking out beneath long golden fur.",
   },
@@ -103,7 +103,7 @@ const guineaPigs = [
     name: "Bengt",
     ageInMonths: 25,
     coatType: "american",
-    image: "assets/images/Bengt_sweden.jpg",
+    image: "assets/images/Bengt_Sweden.jpg",
     imageAlt:
       "|Bengt, a black guinea pig, nibbles a thick slice of cucumber on the grass.",
   },
