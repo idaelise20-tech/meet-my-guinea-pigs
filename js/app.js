@@ -132,20 +132,101 @@ function showSearchResults() {
   guineaPigList.replaceChildren();
 
   matches.forEach((guineaPig) => {
+    const card = document.createElement("article");
+    card.className = "guinea-pig-card";
     if (guineaPig.image) {
       const image = document.createElement("img");
       image.src = guineaPig.image;
       image.alt = guineaPig.imageAlt;
       image.width = 200;
-      guineaPigList.append(image);
+      card.append(image);
     }
     const heading = document.createElement("h2");
     heading.textContent = guineaPig.name;
-    guineaPigList.append(heading);
+    card.append(heading);
+    const details = document.createElement("p");
+    details.textContent = `${guineaPig.ageInMonths} months · ${guineaPig.coatType}`;
+    card.append(details);
+    const favouriteButton = document.createElement("button");
+    favouriteButton.type = "button";
+    favouriteButton.textContent = "Add to favourites";
+    favouriteButton.dataset.id = guineaPig.id;
+    const favouriteIds = JSON.parse(
+      localStorage.getItem("favouriteIds") || "[]",
+    );
+
+    if (favouriteIds.includes(guineaPig.id)) {
+      favouriteButton.textContent = "Added to favourites";
+      favouriteButton.disabled = true;
+    }
+
+    favouriteButton.addEventListener("click", () => {
+      const savedIds = JSON.parse(localStorage.getItem("favouriteIds") || "[]");
+      if (savedIds.includes(guineaPig.id)) return;
+
+      savedIds.push(guineaPig.id);
+      localStorage.setItem("favouriteIds", JSON.stringify(savedIds));
+
+      favouriteButton.textContent = "Added to favourites";
+      favouriteButton.disabled = true;
+    });
+    card.append(favouriteButton);
+    guineaPigList.append(card);
   });
 }
 
-searchInput.addEventListener("input", showSearchResults);
-coatFilter.addEventListener("change", showSearchResults);
-ageSort.addEventListener("change", showSearchResults);
-showSearchResults();
+if (guineaPigList) {
+  searchInput.addEventListener("input", showSearchResults);
+  coatFilter.addEventListener("change", showSearchResults);
+  ageSort.addEventListener("change", showSearchResults);
+  showSearchResults();
+}
+const favouritesList = document.querySelector("#favourites-list");
+
+function showFavourites() {
+  const savedIds = JSON.parse(localStorage.getItem("favouriteIds") || "[]");
+  const favourites = guineaPigs.filter((pig) => savedIds.includes(pig.id));
+
+  favouritesList.replaceChildren();
+
+  if (favourites.length === 0) {
+    favouritesList.textContent = "You haven't added any favourites yet.";
+    return;
+  }
+
+  favourites.forEach((pig) => {
+    const card = document.createElement("article");
+    card.className = "guinea-pig-card";
+
+    const image = document.createElement("img");
+    image.src = pig.image;
+    image.alt = pig.imageAlt;
+    image.width = 200;
+
+    const heading = document.createElement("h2");
+    heading.textContent = pig.name;
+
+    const details = document.createElement("p");
+    details.textContent = `${pig.ageInMonths} months · ${pig.coatType}`;
+
+    const removeButton = document.createElement("button");
+    removeButton.type = "button";
+    removeButton.textContent = "Remove";
+
+    removeButton.addEventListener("click", () => {
+      const currentIds = JSON.parse(
+        localStorage.getItem("favouriteIds") || "[]",
+      );
+      const remainingIds = currentIds.filter((id) => id !== pig.id);
+      localStorage.setItem("favouriteIds", JSON.stringify(remainingIds));
+      showFavourites();
+    });
+
+    card.append(image, heading, details, removeButton);
+    favouritesList.append(card);
+  });
+}
+
+if (favouritesList) {
+  showFavourites();
+}
