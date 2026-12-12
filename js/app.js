@@ -230,3 +230,14 @@ function showFavourites() {
 if (favouritesList) {
   showFavourites();
 }
+const contactForm = document.querySelector("#contact-form");
+
+if (contactForm) {
+  const contactStatus = document.querySelector("#contact-status");
+
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    contactStatus.textContent =
+      "Thank you for trying the demo. No message was sent.";
+  });
+}
