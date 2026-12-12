@@ -4,26 +4,44 @@ const guineaPigs = [
     name: "Cutie",
     ageInMonths: 3,
     coatType: "rex",
-    image: "assets/images/Cutie1.jpg.JPEG",
+    image: "assets/images/Cutie1.jpg",
     imageAlt:
       "	Cutie faces the camera on a red blanket, with a pink nose peeking through golden fur.",
-    extraImage: "assets/images/Cutie2.jpg.JPEG",
-    extraImageAlt: "Cutie faces the camera on a red blanket",
+    extraImages: [
+      {
+        src: "assets/images/Cutie2.jpg",
+        alt: "Cutie facing the camera on a red blanket",
+      },
+      {
+        src: "assets/images/Cutie3.jpg",
+        alt: "Cutie sitting upright on the red blanket",
+      },
+      {
+        src: "assets/images/cutie4.jpg",
+        alt: "Cutie being held in a person's hands",
+      },
+    ],
   },
   {
     id: 2,
     name: "Pippi",
     ageInMonths: 6,
     coatType: "rex",
-    image: "assets/images/Pippi.JPG",
+    image: "assets/images/Pippi.jpg",
     imageAlt: "	Pippi sits on a red blanket and looks towards the camera.",
+    extraImages: [
+      {
+        src: "assets/images/Baby_Pippi.jpg",
+        alt: "Pippi as a baby in the enclosure with other guinea pigs.",
+      },
+    ],
   },
   {
     id: 3,
     name: "Molly",
     ageInMonths: 6,
     coatType: "long-haired",
-    image: "assets/images/Molly2.jpg.JPEG",
+    image: "assets/images/Molly2.jpg",
     imageAlt:
       "Molly sits on a red blanket with long, pale fur falling over one eye.",
   },
@@ -32,7 +50,7 @@ const guineaPigs = [
     name: "Yummi",
     ageInMonths: 60,
     coatType: "long-haired",
-    image: "assets/images/Yummi.jpg.JPEG",
+    image: "assets/images/Yummi.jpg",
     imageAlt:
       "Yummi sits on a red blanket with a streak of white running through his long, dark fur.",
   },
@@ -41,7 +59,7 @@ const guineaPigs = [
     name: "Dolly",
     ageInMonths: 48,
     coatType: "american",
-    image: "assets/images/Dolly.JPG",
+    image: "assets/images/Dolly.jpg",
     imageAlt: "Dolly looks towards the camera from a red blanket.",
   },
   {
@@ -231,10 +249,10 @@ function showFavourites() {
     });
 
     card.append(image, heading, details, removeButton);
-    if (pig.extraImage) {
+    if (pig.extraImages && pig.extraImages.length > 0) {
       const photos = [
         { src: pig.image, alt: pig.imageAlt },
-        { src: pig.extraImage, alt: pig.extraImageAlt },
+        ...pig.extraImages,
       ];
       let photoIndex = 0;
 

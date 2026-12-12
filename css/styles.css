@@ -69,8 +69,8 @@ textarea {
 .site-header {
   background-color: var(--color-text);
   background-image:
-    linear-gradient(to top, rgb(0 0 0 / 60%), transparent 90%),
-    url("../assets/images/everone.JPEG");
+    linear-gradient(to top, rgb(0 0 0 / 50%), transparent 90%),
+    url("../assets/images/everone.jpg");
   background-size: cover;
   background-position: center 25%;
 }
