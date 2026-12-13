@@ -54,6 +54,12 @@ const guineaPigs = [
       "Molly sits on a red blanket with long, pale fur falling over one eye.",
     description:
       "We spotted Molly in an advert while looking for another guinea pig to join Dolly and Yummi. Molly and Pippi came from different homes, but they were born about a week apart and joined our family at around the same time.",
+    extraImages: [
+      {
+        src: "assets/images/Molly_lita.jpg",
+        alt: "Molly in Pernille's arms.",
+      },
+    ],
   },
   {
     id: 4,
@@ -65,6 +71,12 @@ const guineaPigs = [
       "Yummi sits on a red blanket with a streak of white running through his long, dark fur.",
     description:
       "After we lost Pia, we looked for a friend for Dolly. We found Yummi, who was just over two years old when he moved in with us.",
+    extraImages: [
+      {
+        src: "assets/images/Dolly_Yummi.jpg",
+        alt: "Dolly and Yummi together.",
+      },
+    ],
   },
   {
     id: 5,
@@ -75,6 +87,12 @@ const guineaPigs = [
     imageAlt: "Dolly looks towards the camera from a red blanket.",
     description:
       "Dolly was ten months old when she came to keep Pia company. She is a gentle guinea pig with a real fondness for treats.",
+    extraImages: [
+      {
+        src: "assets/images/Dolly_spist.jpg",
+        alt: "Dolly after a treat with red fur.",
+      },
+    ],
   },
   {
     id: 6,
@@ -97,6 +115,16 @@ const guineaPigs = [
       "Pia rests on a bed of hay, with a golden-brown face and darker brown fur along her back",
     description:
       "Pia and Poppy were our first guinea pigs. After we lost Poppy, Dolly came to keep Pia company. Sadly, we soon learned that Pia had cancer, and we had to say goodbye to her.",
+    extraImages: [
+      {
+        src: "assets/images/Pia_ute.jpg",
+        alt: "Pia outside in the grass.",
+      },
+      {
+        src: "assets/images/Pia_utkledd.jpg",
+        alt: "Pia in a costume.",
+      },
+    ],
   },
   {
     id: 8,
@@ -119,6 +147,12 @@ const guineaPigs = [
       "Poppy sits on a wooden floor, her dark fur standing out against the pale wood.",
     description:
       "Poppy came to live with us together with Pia. They were both in poorer health than we realised, and Poppy sadly died unexpectedly after only a short time with us.",
+    extraImages: [
+      {
+        src: "assets/images/Poppy.jpg",
+        alt: "Poppy from the side.",
+      },
+    ],
   },
   {
     id: 10,
@@ -141,6 +175,12 @@ const guineaPigs = [
       "Baby Nugget is held in two hands, with a white stripe running down the forehead to a pink nose.|",
     description:
       "Nugget was born at our home along with Cutie and Bamse. We watched Nugget grow up and settle into a happy new home.",
+    extraImages: [
+      {
+        src: "assets/images/Nugget_Cutie.jpg",
+        alt: "Nugget and Cutie as babies together.",
+      },
+    ],
   },
 
   {

@@ -5,6 +5,8 @@ A student project featuring a guinea pig catalogue with search, filters, sorting
 This website is a student project created for educational purposes.
 It is not an official website or affiliated with any organisation.
 
+On the favourites page, each guinea pig that lived with us has a photo gallery. Use Previous and Next to browse the photos in a loop and see which photo is showing. Sara, Oskar and Bengt, whom we met in Sweden, each have one photo.
+
 ## Sources
 
-- Font: [Nunito on Google Fonts](https://fonts.google.com/specimen/Nunito)
+Font: [Nunito on Google Fonts](https://fonts.google.com/specimen/Nunito)
