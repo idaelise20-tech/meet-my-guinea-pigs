@@ -7,6 +7,8 @@ const guineaPigs = [
     image: "assets/images/Cutie1.jpg",
     imageAlt:
       "	Cutie faces the camera on a red blanket, with a pink nose peeking through golden fur.",
+    description:
+      "Cutie was one of Pippi's three surprise babies. We got to watch Cutie grow from a tiny newborn into a full-grown guinea pig.",
     extraImages: [
       {
         src: "assets/images/Cutie2.jpg",
@@ -29,6 +31,8 @@ const guineaPigs = [
     coatType: "rex",
     image: "assets/images/Pippi.jpg",
     imageAlt: "	Pippi sits on a red blanket and looks towards the camera.",
+    description:
+      "We found Pippi while we were waiting to hear whether Molly could come home with us. A few weeks after Pippi arrived, we discovered she was expecting. Her three little surprises were Cutie, Nugget and Bamse.",
     extraImages: [
       {
         src: "assets/images/Baby_Pippi.jpg",
@@ -44,6 +48,8 @@ const guineaPigs = [
     image: "assets/images/Molly2.jpg",
     imageAlt:
       "Molly sits on a red blanket with long, pale fur falling over one eye.",
+    description:
+      "We spotted Molly in an advert while looking for another guinea pig to join Dolly and Yummi. Molly and Pippi came from different homes, but they were born about a week apart and joined our family at around the same time.",
   },
   {
     id: 4,
@@ -53,6 +59,8 @@ const guineaPigs = [
     image: "assets/images/Yummi.jpg",
     imageAlt:
       "Yummi sits on a red blanket with a streak of white running through his long, dark fur.",
+    description:
+      "After we lost Pia, we looked for a friend for Dolly. We found Yummi, who was just over two years old when he moved in with us.",
   },
   {
     id: 5,
@@ -61,6 +69,8 @@ const guineaPigs = [
     coatType: "american",
     image: "assets/images/Dolly.jpg",
     imageAlt: "Dolly looks towards the camera from a red blanket.",
+    description:
+      "Dolly was ten months old when she came to keep Pia company. She is a gentle guinea pig with a real fondness for treats.",
   },
   {
     id: 6,
@@ -70,6 +80,8 @@ const guineaPigs = [
     image: "assets/images/Sara_Sweden.jpg",
     imageAlt:
       "Sara nibbles a cucumber slice on the grass, her white nose poking out beneath long golden fur.",
+    description:
+      "We met Sara on a farm in Sweden. In our photo, her white nose peeks out from under her long fur as she nibbles a slice of cucumber.",
   },
   {
     id: 7,
@@ -79,6 +91,8 @@ const guineaPigs = [
     image: "assets/images/Pia_inne.jpg",
     imageAlt:
       "Pia rests on a bed of hay, with a golden-brown face and darker brown fur along her back",
+    description:
+      "Pia and Poppy were our first guinea pigs. After we lost Poppy, Dolly came to keep Pia company. Sadly, we soon learned that Pia had cancer, and we had to say goodbye to her.",
   },
   {
     id: 8,
@@ -88,6 +102,8 @@ const guineaPigs = [
     image: "assets/images/Oskar_sweden.jpg",
     imageAlt:
       "Oskar sits on someone's lap, facing the camera with his front paws resting on their hands.",
+    description:
+      "We met Oskar at Mickelgård during our summer holiday in Sweden. Here he is sitting on a lap and looking straight at the camera.",
   },
   {
     id: 9,
@@ -97,6 +113,8 @@ const guineaPigs = [
     image: "assets/images/Poppy2.jpg",
     imageAlt:
       "Poppy sits on a wooden floor, her dark fur standing out against the pale wood.",
+    description:
+      "Poppy came to live with us together with Pia. They were both in poorer health than we realised, and Poppy sadly died unexpectedly after only a short time with us.",
   },
   {
     id: 10,
@@ -106,6 +124,8 @@ const guineaPigs = [
     image: "assets/images/Bengt_Sweden.jpg",
     imageAlt:
       "|Bengt, a black guinea pig, nibbles a thick slice of cucumber on the grass.",
+    description:
+      "Bengt is one of the guinea pigs we visited on a farm in Sweden. We photographed him outside with a slice of cucumber between his paws.",
   },
   {
     id: 11,
@@ -115,6 +135,8 @@ const guineaPigs = [
     image: "assets/images/Nugget.jpg",
     imageAlt:
       "Baby Nugget is held in two hands, with a white stripe running down the forehead to a pink nose.|",
+    description:
+      "Nugget was born at our home along with Cutie and Bamse. We watched Nugget grow up and settle into a happy new home.",
   },
 
   {
@@ -125,6 +147,8 @@ const guineaPigs = [
     image: "assets/images/Bamsebror.jpg",
     imageAlt:
       "Bamse stands beside a wooden wall in his enclosure, showing his ruffled reddish-brown fur.",
+    description:
+      "Bamse grew up with us alongside Cutie and Nugget. Bamse has since moved to a new home and is doing well there.",
   },
 ];
 
@@ -169,6 +193,11 @@ function showSearchResults() {
     const details = document.createElement("p");
     details.textContent = `${guineaPig.ageInMonths} months · ${guineaPig.coatType}`;
     card.append(details);
+    if (guineaPig.description) {
+      const description = document.createElement("p");
+      description.textContent = guineaPig.description;
+      card.append(description);
+    }
     const favouriteButton = document.createElement("button");
     favouriteButton.type = "button";
     favouriteButton.textContent = "Add to favourites";
