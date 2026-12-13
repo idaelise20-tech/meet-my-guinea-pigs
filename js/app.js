@@ -38,6 +38,10 @@ const guineaPigs = [
         src: "assets/images/Baby_Pippi.jpg",
         alt: "Pippi as a baby in the enclosure with other guinea pigs.",
       },
+      {
+        src: "assets/images/Pippi_babyene.jpg",
+        alt: "Pippi with babys in the enclosure.",
+      },
     ],
   },
   {
@@ -149,6 +153,12 @@ const guineaPigs = [
       "Bamse stands beside a wooden wall in his enclosure, showing his ruffled reddish-brown fur.",
     description:
       "Bamse grew up with us alongside Cutie and Nugget. Bamse has since moved to a new home and is doing well there.",
+    extraImages: [
+      {
+        src: "assets/images/Bamse.jpg",
+        alt: "Bamse in Pernille's hands, looking up at the camera with his ruffled reddish-brown fur.",
+      },
+    ],
   },
 ];
 
@@ -277,7 +287,19 @@ function showFavourites() {
       showFavourites();
     });
 
-    card.append(image, heading, details, removeButton);
+    const photoFrame = document.createElement("div");
+    photoFrame.className = "guinea-pig-card__photo";
+    photoFrame.append(image);
+
+    card.append(photoFrame, heading, details);
+
+    if (pig.description) {
+      const description = document.createElement("p");
+      description.textContent = pig.description;
+      card.append(description);
+    }
+
+    card.append(removeButton);
     if (pig.extraImages && pig.extraImages.length > 0) {
       const photos = [
         { src: pig.image, alt: pig.imageAlt },
