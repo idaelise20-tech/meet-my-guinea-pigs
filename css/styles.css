@@ -215,9 +215,14 @@ textarea {
 }
 
 /* Age and coat type */
-#favourites-list .guinea-pig-card h2 + p {
+.guinea-pig-card .guinea-pig-card__details {
+  width: fit-content;
+  padding: 0.2rem 0.7rem;
+  border-radius: 1rem;
+  background-color: #e7efe9;
+  color: var(--color-accent);
   font-size: 0.9rem;
-  color: #62584f;
+  font-weight: 700;
 }
 
 /* Align the Remove buttons at the bottom of each row */
@@ -296,4 +301,11 @@ textarea {
   border-color: var(--color-border);
   color: var(--color-accent);
   cursor: default;
+}
+/* Full-width catalogue photos on small screens */
+@media (width < 40rem) {
+  #guinea-pig-list .guinea-pig-card img {
+    width: 100%;
+    height: auto;
+  }
 }

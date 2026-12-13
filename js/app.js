@@ -4,7 +4,7 @@ const guineaPigs = [
     name: "Cutie",
     ageInMonths: 3,
     coatType: "rex",
-    image: "assets/images/Cutie1.jpg",
+    image: "assets/images/Cutie3.jpg",
     imageAlt:
       "	Cutie faces the camera on a red blanket, with a pink nose peeking through golden fur.",
     description:
@@ -15,7 +15,7 @@ const guineaPigs = [
         alt: "Cutie facing the camera on a red blanket",
       },
       {
-        src: "assets/images/Cutie3.jpg",
+        src: "assets/images/Cutie1.jpg",
         alt: "Cutie sitting upright on the red blanket",
       },
       {
@@ -241,6 +241,7 @@ function showSearchResults() {
     heading.textContent = guineaPig.name;
     card.append(heading);
     const details = document.createElement("p");
+    details.className = "guinea-pig-card__details";
     details.textContent = `${guineaPig.ageInMonths} months · ${guineaPig.coatType}`;
     card.append(details);
     if (guineaPig.description) {
@@ -316,6 +317,7 @@ function showFavourites() {
     heading.textContent = pig.name;
 
     const details = document.createElement("p");
+    details.className = "guinea-pig-card__details";
     details.textContent = `${pig.ageInMonths} months · ${pig.coatType}`;
 
     const removeButton = document.createElement("button");
