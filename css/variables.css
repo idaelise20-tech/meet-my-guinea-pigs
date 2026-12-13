@@ -3,7 +3,7 @@
   --color-background: #faf7f2;
   --color-surface: #ffffff;
   --color-text: #302923;
-  --color-accent: #315c45;
+  --color-accent: hsl(148, 30%, 28%);
   --color-border: #80766c;
 
   --font-body: "Nunito", Arial, sans-serif;

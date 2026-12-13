@@ -225,3 +225,75 @@ textarea {
   align-self: flex-start;
   margin-top: auto;
 }
+/* Photo navigation */
+#favourites-list .guinea-pig-card__photo-controls {
+  justify-content: center;
+  gap: var(--space-medium);
+}
+
+#favourites-list .guinea-pig-card__photo-controls button {
+  min-height: 2.75rem;
+  padding: 0.35rem 1rem;
+  border: 1px solid var(--color-accent);
+  border-radius: 0.75rem;
+  background-color: var(--color-surface);
+  color: var(--color-accent);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#favourites-list .guinea-pig-card__photo-controls button:hover {
+  background-color: var(--color-accent);
+  color: var(--color-surface);
+}
+
+/* Remove from favourites */
+#favourites-list .guinea-pig-card > button:last-child {
+  min-height: 2.75rem;
+  padding: 0.25rem 0.5rem;
+  border: 0;
+  background: transparent;
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+#favourites-list .guinea-pig-card > button:last-child:hover {
+  color: var(--color-accent);
+}
+
+/* Show keyboard focus */
+#favourites-list button:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+/* Add to favourites */
+#guinea-pig-list .guinea-pig-card > button {
+  min-height: 2.75rem;
+  padding: 0.4rem 1rem;
+  border: 1px solid var(--color-accent);
+  border-radius: 0.75rem;
+  background-color: var(--color-accent);
+  color: var(--color-surface);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#guinea-pig-list .guinea-pig-card > button:enabled:hover {
+  background-color: var(--color-surface);
+  color: var(--color-accent);
+}
+
+#guinea-pig-list .guinea-pig-card > button:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+/* Already added to favourites */
+#guinea-pig-list .guinea-pig-card > button:disabled {
+  background-color: var(--color-background);
+  border-color: var(--color-border);
+  color: var(--color-accent);
+  cursor: default;
+}

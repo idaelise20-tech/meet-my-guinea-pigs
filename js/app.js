@@ -250,28 +250,32 @@ function showSearchResults() {
     }
     const favouriteButton = document.createElement("button");
     favouriteButton.type = "button";
-    favouriteButton.textContent = "Add to favourites";
-    favouriteButton.dataset.id = guineaPig.id;
+    function updateFavouriteButton(isFavourite) {
+      favouriteButton.textContent = isFavourite
+        ? "Remove from favourites"
+        : "Add to favourites";
 
-    // Read the saved IDs to check whether this guinea pig is already a favourite.
-    const favouriteIds = JSON.parse(
-      localStorage.getItem("favouriteIds") || "[]",
-    );
-
-    if (favouriteIds.includes(guineaPig.id)) {
-      favouriteButton.textContent = "Added to favourites";
-      favouriteButton.disabled = true;
+      favouriteButton.classList.toggle("is-favourite", isFavourite);
     }
 
+    const savedIds = JSON.parse(localStorage.getItem("favouriteIds") || "[]");
+    updateFavouriteButton(savedIds.includes(guineaPig.id));
+
     favouriteButton.addEventListener("click", () => {
-      const savedIds = JSON.parse(localStorage.getItem("favouriteIds") || "[]");
-      if (savedIds.includes(guineaPig.id)) return;
+      const currentIds = JSON.parse(
+        localStorage.getItem("favouriteIds") || "[]",
+      );
+      const isFavourite = currentIds.includes(guineaPig.id);
 
-      savedIds.push(guineaPig.id);
-      localStorage.setItem("favouriteIds", JSON.stringify(savedIds));
+      if (isFavourite) {
+        const remainingIds = currentIds.filter((id) => id !== guineaPig.id);
+        localStorage.setItem("favouriteIds", JSON.stringify(remainingIds));
+      } else {
+        currentIds.push(guineaPig.id);
+        localStorage.setItem("favouriteIds", JSON.stringify(currentIds));
+      }
 
-      favouriteButton.textContent = "Added to favourites";
-      favouriteButton.disabled = true;
+      updateFavouriteButton(!isFavourite);
     });
     card.append(favouriteButton);
     guineaPigList.append(card);
