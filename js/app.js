@@ -410,6 +410,13 @@ if (contactForm) {
 
   contactForm.addEventListener("submit", (event) => {
     event.preventDefault();
+    const formData = new FormData(contactForm);
+
+    console.log({
+      name: formData.get("name"),
+      email: formData.get("email"),
+      message: formData.get("message"),
+    });
     contactStatus.textContent =
       "Thank you for trying the demo. No message was sent.";
   });

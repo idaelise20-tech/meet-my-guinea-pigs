@@ -134,6 +134,29 @@ textarea {
 .contact-form button {
   justify-self: start;
 }
+/* Site footer */
+.site-footer {
+  display: grid;
+  gap: var(--space-medium);
+  margin-top: var(--space-large);
+  padding: var(--space-large) var(--space-medium);
+  border-top: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.site-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-small) var(--space-medium);
+}
+
+.site-footer__disclaimer {
+  font-size: 0.875rem;
+}
 /* Layout for wider screens */
 @media (min-width: 40rem) {
   .catalogue__list {
