@@ -171,7 +171,7 @@ textarea {
   }
 }
 /* Favourite cards */
-#favourites-list .guinea-pig-card {
+.guinea-pig-card {
   display: flex;
   flex-direction: column;
   gap: var(--space-small);
@@ -205,12 +205,12 @@ textarea {
     height: 42rem;
   }
 }
-#favourites-list .guinea-pig-card h2 {
+.guinea-pig-card h2 {
   margin: 0;
   color: var(--color-accent);
 }
 
-#favourites-list .guinea-pig-card p {
+.guinea-pig-card p {
   margin: 0;
 }
 
@@ -225,8 +225,8 @@ textarea {
   font-weight: 700;
 }
 
-/* Align the Remove buttons at the bottom of each row */
-#favourites-list .guinea-pig-card > button:last-child {
+/* Align action buttons at the bottom of each card. */
+.guinea-pig-card > button:last-child {
   align-self: flex-start;
   margin-top: auto;
 }
@@ -307,5 +307,6 @@ textarea {
   #guinea-pig-list .guinea-pig-card img {
     width: 100%;
     height: auto;
+    max-height: 22rem;
   }
 }
