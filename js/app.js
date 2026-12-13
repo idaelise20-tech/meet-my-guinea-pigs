@@ -81,7 +81,7 @@ const guineaPigs = [
         alt: "Dolly and Yummi together.",
       },
       {
-        src: "assets/images/Y_D_C.JPG",
+        src: "assets/images/Y_D_C.jpg",
         alt: "Yummi, Dolly and Cutie sit together on a red blanket.",
       },
     ],
