@@ -117,7 +117,7 @@ const guineaPigs = [
       "Pia and Poppy were our first guinea pigs. After we lost Poppy, Dolly came to keep Pia company. Sadly, we soon learned that Pia had cancer, and we had to say goodbye to her.",
     extraImages: [
       {
-        src: "assets/images/Pia_ute.jpg",
+        src: "assets/images/Pia_Ute.jpg",
         alt: "Pia outside in the grass.",
       },
       {
