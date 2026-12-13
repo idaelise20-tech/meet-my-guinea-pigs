@@ -161,27 +161,20 @@ textarea {
 @media (min-width: 40rem) {
   .catalogue__list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    .site-footer {
-      text-align: center;
-    }
-
-    .site-footer nav {
-      justify-content: center;
-    }
   }
+}
 
-  .catalogue__controls {
-    grid-template-columns: 2fr 1fr 1fr;
-  }
+.catalogue__controls {
+  grid-template-columns: 2fr 1fr 1fr;
+}
 
-  .site-header {
-    max-width: 48rem;
-    margin-inline: auto;
-  }
+.site-header {
+  max-width: 48rem;
+  margin-inline: auto;
+}
 
-  .site-header__inner {
-    min-height: 20rem;
-  }
+.site-header__inner {
+  min-height: 20rem;
 }
 
 /* Wider layout on desktop */
@@ -200,7 +193,7 @@ textarea {
     height: 42rem;
   }
 }
-/* Favourite cards */
+/* Shared card layout for the catalogue and favourites */
 .guinea-pig-card {
   display: flex;
   flex-direction: column;

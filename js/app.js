@@ -258,6 +258,7 @@ function showSearchResults() {
 
       favouriteButton.classList.toggle("is-favourite", isFavourite);
     }
+    // Store only the IDs so the catalogue and favourites page use the same guinea pig data.
 
     const savedIds = JSON.parse(localStorage.getItem("favouriteIds") || "[]");
     updateFavouriteButton(savedIds.includes(guineaPig.id));
@@ -374,6 +375,8 @@ function showFavourites() {
         image.alt = photos[photoIndex].alt;
         counter.textContent = `${photoIndex + 1} of ${photos.length}`;
       }
+      // The gallery loops in both directions, from the first photo to the last and back.
+
       previous.addEventListener("click", () => {
         if (photoIndex === 0) {
           photoIndex = photos.length - 1;
