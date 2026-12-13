@@ -42,6 +42,10 @@ const guineaPigs = [
         src: "assets/images/Pippi_babyene.jpg",
         alt: "Pippi with babys in the enclosure.",
       },
+      {
+        src: "assets/images/Cutie_Pippi.jpg",
+        alt: "Pippi sits beside her daughter Cutie on a red blanket.",
+      },
     ],
   },
   {
@@ -75,6 +79,10 @@ const guineaPigs = [
       {
         src: "assets/images/Dolly_Yummi.jpg",
         alt: "Dolly and Yummi together.",
+      },
+      {
+        src: "assets/images/Y_D_C.JPG",
+        alt: "Yummi, Dolly and Cutie sit together on a red blanket.",
       },
     ],
   },

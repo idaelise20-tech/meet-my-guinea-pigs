@@ -17,3 +17,5 @@ On the favourites page, each guinea pig that lived with us has a photo gallery. 
 Font: [Nunito on Google Fonts](https://fonts.google.com/specimen/Nunito)
 
 All guinea pig photos on this website were taken by me.
+
+I used ChatGPT for guidance, debugging, code review, help with English wording and to better understand the code I was using, while building the HTML structure, the responsive CSS layout and the JavaScript.
