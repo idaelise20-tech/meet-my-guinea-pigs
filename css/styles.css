@@ -161,6 +161,13 @@ textarea {
 @media (min-width: 40rem) {
   .catalogue__list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    .site-footer {
+      text-align: center;
+    }
+
+    .site-footer nav {
+      justify-content: center;
+    }
   }
 
   .catalogue__controls {
@@ -331,5 +338,15 @@ textarea {
     width: 100%;
     height: auto;
     max-height: 22rem;
+  }
+}
+/* Centre the footer on wider screens */
+@media (min-width: 40rem) {
+  .site-footer p {
+    text-align: center;
+  }
+
+  .site-footer nav {
+    justify-content: center;
   }
 }
